@@ -1,12 +1,10 @@
 # JanVayu Roadmap
 
-This roadmap outlines the planned development phases for JanVayu. Track progress on the [GitHub Projects board](https://github.com/Varnasr/JanVayu/projects).
+Track progress on [GitHub Issues](https://github.com/JanVayu/JanVayu/issues) and the [Roadmap Issue (#34)](https://github.com/JanVayu/JanVayu/issues/34).
 
 ---
 
-## Phase 1: Foundation (Completed)
-
-**Status:** Done
+## Phase 1: Foundation (✅ Completed)
 
 - [x] Single-page real-time AQI dashboard
 - [x] 16-city monitoring via WAQI API
@@ -17,102 +15,105 @@ This roadmap outlines the planned development phases for JanVayu. Track progress
 - [x] Dark mode support
 - [x] Mobile-responsive design
 - [x] Hindi language support (bilingual headers)
-- [x] Favicon and branding
 
 ---
 
-## Phase 2: Social & News Integration (Completed)
-
-**Status:** Done
+## Phase 2: Social & News Integration (✅ Completed)
 
 - [x] Server-side feed aggregation (Netlify Functions)
-- [x] Reddit feed integration (5 subreddits)
-- [x] Twitter/X feed via Nitter RSS proxies
-- [x] Google News RSS proxy (5 categories)
-- [x] Instagram feed via RSS Bridge
+- [x] Reddit, Twitter/X, Google News, Instagram feeds
 - [x] Netlify Blobs caching layer (4-hour refresh)
 - [x] Unified social feed panel with filtering
-- [x] Feed health status endpoint
-- [x] Scheduled fetch (cron every 4 hours)
 
 ---
 
-## Phase 3: Alerts & Communication (Completed)
-
-**Status:** Done
+## Phase 3: Alerts & Communication (✅ Completed)
 
 - [x] AQI threshold alerts with sound notifications
-- [x] Email subscription system (subscribe.js)
-- [x] Daily AQI digest emails via Resend
-- [x] Personalized city selection for subscribers
-- [x] Color-coded email templates
-- [x] Health advisory in digest emails
+- [x] Email subscription system via Resend
+- [x] Daily AQI digest emails with health advisory
 
 ---
 
-## Phase 4: Data Depth & Analysis (Q2 2026)
+## Phase 4: AI Features & Deep Content (✅ Completed — v25.1-v25.3)
 
-**Status:** In Progress
-
-- [ ] Historical AQI trends (Chart.js time series)
-- [ ] Year-over-year comparison charts
-- [ ] Seasonal pattern analysis (stubble burning correlation)
-- [ ] PM2.5 vs PM10 breakdown visualization
-- [ ] AQI heatmap (hourly × daily matrix)
-- [ ] Export data as CSV/JSON
-- [ ] Station-level drill-down (multiple sensors per city)
-
----
-
-## Phase 5: Community & Engagement (Q3 2026)
-
-**Status:** Planned
-
-- [ ] Citizen reporting form (upload photos + location)
-- [ ] Community-sourced AQI reports (low-cost sensor integration)
-- [ ] Moderated testimony submission system
-- [ ] Multilingual support (Hindi, Tamil, Bengali, Marathi, Telugu)
-- [ ] Accessibility audit (WCAG 2.1 AA compliance)
-- [ ] PWA support (offline mode, install prompt)
-- [ ] Push notifications for severe AQI spikes
+- [x] Ask JanVayu — natural language air quality Q&A (Groq/Llama 3.3 70B)
+- [x] Health Advisory AI — personalized health recommendations
+- [x] Accountability Brief Generator — AI-powered ward-level briefs
+- [x] Anomaly Explainer — contextual AQI spike analysis
+- [x] GEMM Health Risk Calculator
+- [x] Business Productivity Loss Calculator
+- [x] Policy Effectiveness Tracker
+- [x] Political Accountability Tracker
+- [x] Budget Tracker (NCAP fund flow)
+- [x] Clean Air Mission Tracker
+- [x] Historical trends with seasonal patterns
+- [x] City comparison with international benchmarks
+- [x] 40 content panels across 6 navigation categories
 
 ---
 
-## Phase 6: Policy & Accountability (Q4 2026)
+## Phase 5: Role-Based Platform & Accessibility (✅ Completed — v25.3)
 
-**Status:** Planned
-
-- [ ] NCAP progress tracker (city-level compliance dashboard)
-- [ ] RTI request template generator
-- [ ] Legal case timeline (NGT/Supreme Court orders)
-- [ ] MP/MLA constituency-level AQI scorecards
-- [ ] Industrial pollution source mapping
-- [ ] GRAP stage prediction model
-- [ ] Automated CPCB data audit (checking for missing stations)
-
----
-
-## Phase 7: Scale & Impact (2027)
-
-**Status:** Future
-
-- [ ] 50+ cities coverage
-- [ ] South Asian expansion (Pakistan, Bangladesh, Nepal)
-- [ ] Satellite imagery integration (NASA FIRMS fire data)
-- [ ] Machine learning AQI forecast (24h/48h/72h)
-- [ ] Hyperlocal AQI (ward-level in metros)
-- [ ] API for researchers and journalists
-- [ ] Annual State of Air report (automated generation)
-- [ ] Partnerships with citizen science organizations
+- [x] Role-based landing page with 10 audience roles
+- [x] Personalized dashboards per role
+- [x] Role switcher in header navigation
+- [x] Simple language mode (site-wide plain language toggle)
+- [x] sessionStorage persistence for role + simple mode
+- [x] Glossary overlay with Ctrl+K shortcut
+- [x] Intro tour for first-time visitors
+- [x] 5-language UI (EN, HI, TA, MR, BN)
+- [x] data-simple plain language text on 30+ template intros
 
 ---
 
-## Contributing
+## Phase 5.5: Content & Research Update (✅ Completed — v25.4)
 
-We welcome contributions at any phase. See the [GitHub Issues](https://github.com/Varnasr/JanVayu/issues) for open tasks, or propose new ideas via a [Feature Request](https://github.com/Varnasr/JanVayu/issues/new?template=feature_request.md).
+- [x] Docsify-powered blog at /blog/ with inaugural post
+- [x] Zotero research library integration ([zotero.org/groups/janvayu](https://www.zotero.org/groups/6508140/janvayu/library))
+- [x] IQAir 2025 World Air Quality Report data (Loni, 112.5 µg/m³)
+- [x] New Lancet Planetary Health PM2.5 mortality studies
+- [x] Science Advances PM2.5 inequality study
+- [x] Remaining Varnasr → JanVayu URL migration (index.html, docs-ta)
 
-Priority areas for contributors:
-1. **Data visualization** — Chart.js expertise for Phase 4
-2. **Translations** — Hindi, Tamil, Bengali, Marathi for Phase 5
-3. **Policy research** — NCAP/GRAP/legal tracking for Phase 6
-4. **Low-cost sensors** — Hardware integration for Phase 5
+---
+
+## Phase 6: Mobile & Performance (🔄 Q2 2026)
+
+**Issues:** [#33](https://github.com/JanVayu/JanVayu/issues/33), [#3](https://github.com/JanVayu/JanVayu/issues/3)
+
+- [ ] Full mobile responsiveness audit and fixes
+- [ ] Touch-friendly interactions (44px+ targets)
+- [ ] Lazy-load panel templates
+- [ ] Code-split JavaScript
+- [ ] Lighthouse mobile score > 80
+
+---
+
+## Phase 7: Accessibility & i18n (Q2-Q3 2026)
+
+**Issues:** [#4](https://github.com/JanVayu/JanVayu/issues/4), [#1](https://github.com/JanVayu/JanVayu/issues/1)
+
+- [ ] WCAG 2.1 AA compliance
+- [ ] Complete data-i18n coverage
+- [ ] Translate all 40 panel templates
+
+---
+
+## Phase 8: Data Expansion & CI (Q3 2026)
+
+**Issues:** [#2](https://github.com/JanVayu/JanVayu/issues/2), [#5](https://github.com/JanVayu/JanVayu/issues/5)
+
+- [ ] Expand to 100+ CPCB cities
+- [ ] Lighthouse CI on PRs
+- [ ] axe-core accessibility testing
+
+---
+
+## Phase 9: Community & Scale (2027)
+
+- [ ] PWA with offline support
+- [ ] WhatsApp bot integration
+- [ ] ML-based AQI forecast
+- [ ] South Asian expansion
+- [ ] Open data API
